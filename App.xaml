@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HangMan.HangmanGame"
+             Title="HangMan Game">
+    <VerticalStackLayout Padding="20">
+
+        <!-- Hangman Image -->
+        <Image x:Name="HangmanImage"
+           Source="hangman_0.png"
+           WidthRequest="200"
+           HeightRequest="200"
+           HorizontalOptions="Center"/>
+
+        <!-- Word Display -->
+        <Label x:Name="WordDisplay"
+           Text="_ _ _ _"
+           FontSize="24"
+           HorizontalOptions="Center"
+           Margin="10"/>
+
+        <!-- Alphabet Buttons Container -->
+        <VerticalStackLayout x:Name="LetterButtonsLayout" Spacing="5">
+            <HorizontalStackLayout Spacing="5">
+                <Button x:Name="btnA" Text="A" Clicked="LetterClick"/>
+                <Button x:Name="btnB" Text="B" Clicked="LetterClick"/>
+                <Button x:Name="btnC" Text="C" Clicked="LetterClick"/>
+                <Button x:Name="btnD" Text="D" Clicked="LetterClick"/>
+                <Button x:Name="btnE" Text="E" Clicked="LetterClick"/>
+                <Button x:Name="btnF" Text="F" Clicked="LetterClick"/>
+            </HorizontalStackLayout>
+            <HorizontalStackLayout Spacing="5">
+                <Button x:Name="btnG" Text="G" Clicked="LetterClick"/>
+                <Button x:Name="btnH" Text="H" Clicked="LetterClick"/>
+                <Button x:Name="btnI" Text="I" Clicked="LetterClick"/>
+                <Button x:Name="btnJ" Text="J" Clicked="LetterClick"/>
+                <Button x:Name="btnK" Text="K" Clicked="LetterClick"/>
+                <Button x:Name="btnL" Text="L" Clicked="LetterClick"/>
+            </HorizontalStackLayout>
+            <HorizontalStackLayout Spacing="5">
+                <Button x:Name="btnM" Text="M" Clicked="LetterClick"/>
+                <Button x:Name="btnN" Text="N" Clicked="LetterClick"/>
+                <Button x:Name="btnO" Text="O" Clicked="LetterClick"/>
+                <Button x:Name="btnP" Text="P" Clicked="LetterClick"/>
+                <Button x:Name="btnQ" Text="Q" Clicked="LetterClick"/>
+                <Button x:Name="btnR" Text="R" Clicked="LetterClick"/>
+            </HorizontalStackLayout>
+            <HorizontalStackLayout Spacing="5">
+                <Button x:Name="btnS" Text="S" Clicked="LetterClick"/>
+                <Button x:Name="btnT" Text="T" Clicked="LetterClick"/>
+                <Button x:Name="btnU" Text="U" Clicked="LetterClick"/>
+                <Button x:Name="btnV" Text="V" Clicked="LetterClick"/>
+                <Button x:Name="btnW" Text="W" Clicked="LetterClick"/>
+                <Button x:Name="btnX" Text="X" Clicked="LetterClick"/>
+                <Button x:Name="btnY" Text="Y" Clicked="LetterClick"/>
+                <Button x:Name="btnZ" Text="Z" Clicked="LetterClick"/>
+            </HorizontalStackLayout>
+        </VerticalStackLayout>
+
+        <!-- Restart Button (Manual restart remains available) -->
+        <Button Text="Restart Game"
+            Clicked="RestartGame"
+            HorizontalOptions="Center"
+            Margin="10"/>
+
+    </VerticalStackLayout>
+</ContentPage>
